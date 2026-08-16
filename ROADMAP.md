@@ -44,14 +44,14 @@ flowchart TD
 
 | Stage | Stage Name | Recommended Time | Core Weekly Focus | Docs & Guides |
 | :--- | :--- | :--- | :--- | :--- |
-| **Stage 0** | Prerequisites | 2 Weeks | Core Programming, SQL, REST APIs, Git & Debugging | [Week 1](docs/stage-0-prerequisites/week-1-programming-oop-and-sql.md) \| [Week 2](docs/stage-0-prerequisites/week-2-git-apis-and-debugging.md) |
-| **Stage 1** | Think Like an Engineer | 2 Weeks | Clean Code, Naming, SOLID & Unit Testing | [Week 1](docs/stage-1-think-like-an-engineer/week-1-clean-code-and-naming.md) \| [Week 2](docs/stage-1-think-like-an-engineer/week-2-solid-and-testing.md) |
-| **Stage 2** | Write Maintainable Software | 3 Weeks | Design Patterns, Dependency Injection, Auth & Validation | [Stage 2 Guides](docs/stage-2-write-maintainable-software/) |
-| **Stage 3** | Build Production Software | 3 Weeks | Docker, CI/CD Pipelines, Redis Caching & Queues | [Stage 3 Guides](docs/stage-3-build-production-software/) |
-| **Stage 4** | Design Large Systems | 4 Weeks | System Design, Load Balancing, Database Scaling & Kafka | [Stage 4 Guides](docs/stage-4-design-large-systems/) |
-| **Stage 5** | Software Architecture | 4 Weeks | Clean Architecture, Domain-Driven Design (DDD) & CQRS | [Stage 5 Guides](docs/stage-5-software-architecture/) |
-| **Stage 6** | AI Native Engineer | 4 Weeks | LLMs, MCP Protocol, RAG Pipelines & AI Agents | [Stage 6 Guides](docs/stage-6-ai-native-engineer/) |
-| **Stage 7** | Principal Engineer Mindset | 2 Weeks | Requirements Engineering, Tech Strategy & Leadership | [Stage 7 Guides](docs/stage-7-principal-mindset/) |
+| **Stage 0** | Prerequisites | 2 Weeks | Core Programming, SQL, REST APIs, Git & Debugging | [Week 1](docs/01-stage-0-prerequisites/01-week-1-programming-oop-and-sql.md) \| [Week 2](docs/01-stage-0-prerequisites/02-week-2-git-apis-and-debugging.md) |
+| **Stage 1** | Think Like an Engineer | 2 Weeks | Clean Code, Naming, SOLID & Unit Testing | [Week 1](docs/02-stage-1-think-like-an-engineer/01-week-1-clean-code-and-naming.md) \| [Week 2](docs/02-stage-1-think-like-an-engineer/02-week-2-solid-and-testing.md) |
+| **Stage 2** | Write Maintainable Software | 3 Weeks | Design Patterns, Dependency Injection, Auth & Validation | [Stage 2 Guides](docs/03-stage-2-write-maintainable-software/) |
+| **Stage 3** | Build Production Software | 3 Weeks | Docker, CI/CD Pipelines, Redis Caching & Queues | [Stage 3 Guides](docs/04-stage-3-build-production-software/) |
+| **Stage 4** | Design Large Systems | 4 Weeks | System Design, Load Balancing, Database Scaling & Kafka | [Stage 4 Guides](docs/05-stage-4-design-large-systems/) |
+| **Stage 5** | Software Architecture | 4 Weeks | Clean Architecture, Domain-Driven Design (DDD) & CQRS | [Stage 5 Guides](docs/06-stage-5-software-architecture/) |
+| **Stage 6** | AI Native Engineer | 4 Weeks | LLMs, MCP Protocol, RAG Pipelines & AI Agents | [Stage 6 Guides](docs/07-stage-6-ai-native-engineer/) |
+| **Stage 7** | Principal Engineer Mindset | 2 Weeks | Requirements Engineering, Tech Strategy & Leadership | [Stage 7 Guides](docs/08-stage-7-principal-mindset/) |
 
 ---
 
@@ -61,8 +61,8 @@ flowchart TD
 Feel confident writing basic code independently.
 
 ### Documentation & Weekly Guides
-- [Week 1: Programming Foundations, OOP & SQL](docs/stage-0-prerequisites/week-1-programming-oop-and-sql.md)
-- [Week 2: REST APIs, Git & Debugging](docs/stage-0-prerequisites/week-2-git-apis-and-debugging.md)
+- [Week 1: Programming Foundations, OOP & SQL](docs/01-stage-0-prerequisites/01-week-1-programming-oop-and-sql.md)
+- [Week 2: REST APIs, Git & Debugging](docs/01-stage-0-prerequisites/02-week-2-git-apis-and-debugging.md)
 
 ### Core Topics
 - Basic Programming (C#, Python, JavaScript, or any language you like)
@@ -83,8 +83,8 @@ Feel confident writing basic code independently.
 Write clean, readable code that any team member can easily understand.
 
 ### Documentation & Weekly Guides
-- [Week 1: Clean Code & Meaningful Naming](docs/stage-1-think-like-an-engineer/week-1-clean-code-and-naming.md)
-- [Week 2: SOLID Principles & Unit Testing](docs/stage-1-think-like-an-engineer/week-2-solid-and-testing.md)
+- [Week 1: Clean Code & Meaningful Naming](docs/02-stage-1-think-like-an-engineer/01-week-1-clean-code-and-naming.md)
+- [Week 2: SOLID Principles & Unit Testing](docs/02-stage-1-think-like-an-engineer/02-week-2-solid-and-testing.md)
 
 ### Core Topics
 - Clean Code basics (good variable names, small functions)

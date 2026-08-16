@@ -43,57 +43,49 @@ ai-software-engineer-roadmap/
 ├── LICENSE                        # MIT License
 │
 ├── docs/                          # Core Engineering Knowledge Base
-│   ├── 00-career-roadmap/            # Career progression & skill paths
-│   ├── 01-computer-science/          # CS fundamentals for AI engineers
-│   ├── 02-software-engineering/      # Core engineering practices
-│   ├── 03-system-design/             # Scalable system design principles
-│   ├── 04-software-architecture/     # Architectural styles & patterns
-│   ├── 05-domain-driven-design/      # Strategic & tactical DDD
-│   ├── 06-clean-architecture/        # Decoupled software layering
-│   ├── 07-design-patterns/           # Classic & modern design patterns
-│   ├── 08-cloud/                     # Cloud platforms & serverless
-│   ├── 09-devops/                    # CI/CD, Docker, Kubernetes & IaC
-│   ├── 10-testing/                   # Unit, integration & AI testing
-│   ├── 11-security/                  # Application & AI security
-│   ├── 12-ai-engineering/            # LLMs, embeddings, RAG & fine-tuning
-│   ├── 13-agent-engineering/         # Multi-agent systems & MCP
-│   ├── 14-requirement-engineering/   # System specification & PRDs
-│   ├── 15-business-analysis/         # Domain modeling & business logic
-│   ├── 16-product-thinking/          # Product engineering mindset
-│   ├── 17-engineering-leadership/    # Team leading & technical strategy
-│   └── 18-interview-preparation/     # System design & AI interviews
+│   ├── 01-stage-0-prerequisites/             # Core Programming, SQL, REST APIs, Git
+│   ├── 02-stage-1-think-like-an-engineer/    # Clean Code, Naming, SOLID & Unit Testing
+│   ├── 03-stage-2-write-maintainable-software/  # Design Patterns, DI, Auth & Validation
+│   ├── 04-stage-3-build-production-software/  # Docker, CI/CD, Caching & Queues
+│   ├── 05-stage-4-design-large-systems/      # Load Balancing, DB Scaling & Kafka
+│   ├── 06-stage-5-software-architecture/     # Clean Architecture, DDD & CQRS
+│   ├── 07-stage-6-ai-native-engineer/        # LLMs, MCP, RAG & AI Agents
+│   └── 08-stage-7-principal-mindset/         # Requirements, Tech Strategy & Leadership
 │
 ├── examples/                      # Executable Code Examples
-│   ├── solid/                        # SOLID principles in code
-│   ├── design-patterns/              # Design pattern implementations
-│   ├── ddd/                          # DDD bounded contexts & aggregates
-│   ├── clean-architecture/           # Clean architecture templates
-│   ├── cqrs/                         # Command Query Responsibility Segregation
-│   ├── event-driven/                 # Event-driven architecture setups
-│   ├── microservices/                # Microservice communication patterns
-│   ├── api-design/                   # REST, gRPC & GraphQL patterns
-│   ├── testing/                      # Automated test suites
-│   ├── ai-agents/                    # Agent loops & tool calling
-│   └── mcp/                          # Model Context Protocol servers/clients
+│   ├── 01-solid/                     # SOLID principles in code
+│   ├── 02-design-patterns/           # Design pattern implementations
+│   ├── 03-clean-architecture/        # Clean architecture templates
+│   ├── 04-api-design/                # REST, gRPC & GraphQL patterns
+│   ├── 05-testing/                   # Automated test suites
+│   ├── 06-event-driven/              # Event-driven architecture setups
+│   ├── 07-cqrs/                      # Command Query Responsibility Segregation
+│   ├── 08-ddd/                       # DDD bounded contexts & aggregates
+│   ├── 09-microservices/             # Microservice communication patterns
+│   ├── 10-ai-agents/                 # Agent loops & tool calling
+│   └── 11-mcp/                       # Model Context Protocol servers/clients
 │
 ├── projects/                      # Hands-on Project Builds
-│   ├── beginner/                     # Starter AI-assisted apps
-│   ├── intermediate/                 # Full-stack AI applications
-│   ├── advanced/                     # Complex multi-agent systems
-│   ├── enterprise/                   # High-concurrency enterprise apps
-│   └── real-world/                   # Production-ready case studies
+│   ├── 01-beginner/                  # Starter AI-assisted apps
+│   ├── 02-intermediate/              # Full-stack AI applications
+│   ├── 03-advanced/                  # Complex multi-agent systems
+│   ├── 04-enterprise/                # High-concurrency enterprise apps
+│   └── 05-real-world/                # Production-ready case studies
 │
 ├── interview/                     # Interview Master Class
-│   ├── system-design/                # Distributed system design questions
-│   ├── architecture/                 # Software architecture breakdowns
-│   ├── ddd/                          # Domain modeling interview challenges
-│   ├── behavioral/                   # Leadership & STAR framework answers
-│   ├── ai-interviews/                # AI & Agentic system design interviews
-│   └── case-studies/                 # Real company architectural tear-downs
+│   ├── 01-stage-0-prerequisites.md   # Foundations interview review
+│   ├── 02-behavioral/                # Leadership & STAR framework answers
+│   ├── 03-system-design/             # Distributed system design questions
+│   ├── 04-architecture/              # Software architecture breakdowns
+│   ├── 05-ddd/                       # Domain modeling interview challenges
+│   ├── 06-ai-interviews/             # AI & Agentic system design interviews
+│   └── 07-case-studies/              # Real company architectural tear-downs
 │
-├── templates/                     # Project & Architecture Starter Kits
-├── cheat-sheets/                  # Quick Reference Cards (Architecture, AI, System Design)
+├── cheat-sheets/                  # Quick Reference Cards
+│   └── 01-stage-0-prerequisites.md
 ├── diagrams/                      # System Architecture & Flow Diagrams
+│   └── 01-stage-0-prerequisites.md
+├── templates/                     # Project & Architecture Starter Kits
 ├── prompts/                       # Production System Prompts & Agent Instructions
 ├── resources/                     # Recommended Books, Papers & Repositories
 └── assets/                        # Visual Assets & Media
