@@ -25,6 +25,7 @@ For a long time, I never considered myself a "top-tier" competitive programmer. 
 - **Agentic Workflows & Autonomous Systems** - Orchestrating multi-agent networks, tools, and human-in-the-loop intelligence.
 - **Software Architecture & DDD** - Clean Architecture, SOLID, Domain-Driven Design, CQRS, and Event-Driven systems.
 - **Progress Dashboard** - [Track your tasks, XP, and growth in PROGRESS.md](PROGRESS.md)
+- **Study Plan** - [Dec 2026 to Feb 2027 AI-assisted learning plan, learning log and decision log](docs/00-study-plan/README.md)
 - **Roadmap** - How to become an AI Software Engineer
 - **Foundations** - Core principles and architecture
 - **Tools** - LangChain, LlamaIndex, MCP, Pinecone, Groq
@@ -43,6 +44,7 @@ ai-software-engineer-roadmap/
 ├── LICENSE                        # MIT License
 │
 ├── docs/                          # Core Engineering Knowledge Base
+│   ├── 00-study-plan/                        # Study plan, learning log & decision log
 │   ├── 01-stage-0-prerequisites/             # Core Programming, SQL, REST APIs, Git
 │   ├── 02-stage-1-think-like-an-engineer/    # Clean Code, Naming, SOLID & Unit Testing
 │   ├── 03-stage-2-write-maintainable-software/  # Design Patterns, DI, Auth & Validation

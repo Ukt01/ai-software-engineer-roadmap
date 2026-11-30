@@ -20,3 +20,10 @@ This file contains project-scoped rules and instructions for AI agents working i
 
 ## Continuous Maintenance Rule
 As discussions progress and new features/sections are added, update `.agents/AGENTS.md` to reflect new project decisions, conventions, and memory.
+
+## Study Plan & Learning Log
+- `docs/00-study-plan/README.md` holds the Dec 2026 to Feb 2027 AI-assisted study plan, schedule, learning rules and the main project spec (natural language to SQL over a financial schema).
+- Session notes go in `docs/00-study-plan/02-learning-log.md`. Architecture decisions go in `docs/00-study-plan/01-decision-log.md` (ADR style).
+- Progress is tracked in a private Google Sheet linked from the study plan. Update the sheet, not the markdown, when a session is done.
+- This repository is public. Use synthetic data only. Never add employer names, client data or confidential code.
+- Learning approach: AI writes first drafts, the owner must be able to explain every component out loud. Prefer architecture and design reasoning over syntax.
